@@ -88,21 +88,21 @@
 				<form class="contact-form" action="mailto:thedailygrind@outlook.com" method="post" enctype="text/plain">
 					<div class="form-name-row">
 						<label class="form-field">
-							<span>First Name</span>
-							<input type="text" name="firstName" autocomplete="given-name"  />/>
+							<span>First Name <span class="required-marker" aria-hidden="true">*</span></span>
+							<input type="text" name="firstName" autocomplete="given-name" required />
 						</label>
 						<label class="form-field">
-							<span>Last Name<span aria-hidden="true">*</span></span>
+							<span>Last Name <span class="required-marker" aria-hidden="true">*</span></span>
 							<input type="text" name="lastName" autocomplete="family-name" required />
 						</label>
 					</div>
 					<label class="form-field form-email">
-						<span>Email</span>
-						<input type="email" name="email" autocomplete="email" /> />
+						<span>Email <span class="required-marker" aria-hidden="true">*</span></span>
+						<input type="email" name="email" autocomplete="email" required />
 					</label>
 					<label class="form-field form-message">
-						<span>Comment or Message:</span>
-						<textarea name="message" rows="6" ></textarea>
+						<span>Comment or Message: <span class="required-marker" aria-hidden="true">*</span></span>
+						<textarea name="message" rows="6" required></textarea>
 					</label>
 					<button class="send-message" type="submit">Send Message <span aria-hidden="true">⟶</span></button>
 				</form>

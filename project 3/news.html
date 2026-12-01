@@ -36,8 +36,30 @@
 				perspectives, and build meaningful relationships.
 			</p>
 
-			<section class="news-cards" aria-label="Upcoming community events">
-				<a class="news-card news-card-link" href="cafe-science.html" aria-label="Read more about Café Science">
+			<form class="news-filters" id="news-filters" role="search">
+				<div class="news-filter-field news-search-field">
+					<label for="news-search-input">Search events</label>
+					<input
+						id="news-search-input"
+						type="search"
+						placeholder="Search by event or keyword"
+						aria-controls="news-cards"
+					/>
+				</div>
+				<div class="news-filter-field">
+					<label for="news-category-filter">Filter by event</label>
+					<select id="news-category-filter" aria-controls="news-cards">
+						<option value="all">All events</option>
+						<option value="cafe-science">Café Science</option>
+						<option value="arts-crafts">Arts &amp; Crafts</option>
+						<option value="pages-pour-overs">Pages and Pour-Overs</option>
+					</select>
+				</div>
+			</form>
+			<p class="news-results" id="news-results" aria-live="polite"></p>
+
+			<section class="news-cards" id="news-cards" aria-label="Upcoming community events">
+				<a class="news-card news-card-link" data-category="cafe-science" href="cafe-science.html" aria-label="Read more about Café Science">
 					<img class="news-card-image" src="img/cafe-sci-picture.jpg" alt="Guests gathering for Café Science at The Daily Grind Café" />
 					<div class="news-card-copy">
 						<h2>Café Science</h2>
@@ -59,7 +81,7 @@
 					</div>
 				</a>
 
-				<a class="news-card news-card-link" href="arts-crafts.html" aria-label="Read more about Arts and Crafts">
+				<a class="news-card news-card-link" data-category="arts-crafts" href="arts-crafts.html" aria-label="Read more about Arts and Crafts">
 					<img class="news-card-image" src="img/arts-and-crafts.jpg" alt="Arts and Crafts Night setup at The Daily Grind Café" />
 					<div class="news-card-copy">
 						<h2>Arts &amp; Crafts</h2>
@@ -80,7 +102,7 @@
 					</div>
 				</a>
 
-				<a class="news-card news-card-link" href="pages-pour-overs.html" aria-label="Read more about Pages and Pour-Overs">
+				<a class="news-card news-card-link" data-category="pages-pour-overs" href="pages-pour-overs.html" aria-label="Read more about Pages and Pour-Overs">
 					<img class="news-card-image" src="img/pages-and-pours.jpg" alt="Books and coffee for the Pages and Pour-Overs book night" />
 					<div class="news-card-copy">
 						<h2>Pages and Pour-Overs</h2>
@@ -105,6 +127,37 @@
 		<footer class="news-footer">
 			<a class="gallery-home-button" href="index.html">Back to Home Page</a>
 		</footer>
+		<script>
+			const filterForm = document.getElementById("news-filters");
+			const searchInput = document.getElementById("news-search-input");
+			const categoryFilter = document.getElementById("news-category-filter");
+			const resultMessage = document.getElementById("news-results");
+			const eventCards = document.querySelectorAll(".news-card");
+
+			function filterEvents() {
+				const query = searchInput.value.trim().toLocaleLowerCase();
+				const category = categoryFilter.value;
+				let visibleCount = 0;
+
+				eventCards.forEach((card) => {
+					const matchesCategory = category === "all" || card.dataset.category === category;
+					const matchesSearch = card.textContent.toLocaleLowerCase().includes(query);
+					const isVisible = matchesCategory && matchesSearch;
+
+					card.hidden = !isVisible;
+					if (isVisible) visibleCount += 1;
+				});
+
+				resultMessage.textContent =
+					visibleCount === 0
+						? "No events match your search."
+						: `Showing ${visibleCount} ${visibleCount === 1 ? "event" : "events"}.`;
+			}
+
+			filterForm.addEventListener("submit", (event) => event.preventDefault());
+			searchInput.addEventListener("input", filterEvents);
+			categoryFilter.addEventListener("change", filterEvents);
+			filterEvents();
+		</script>
 	</body>
 </html>
-
