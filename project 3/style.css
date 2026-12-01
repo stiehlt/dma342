@@ -2182,6 +2182,20 @@ footer {
 	text-align: center;
 }
 
+.news-card-link {
+	color: inherit;
+	text-decoration: none;
+	transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.news-card-link:hover,
+.news-card-link:focus-visible {
+	transform: translateY(-4px);
+	box-shadow: 0 10px 22px rgba(43, 84, 68, 0.16);
+	outline: 2px solid var(--color-dark);
+	outline-offset: 3px;
+}
+
 .news-card-image {
 	display: block;
 	width: 100%;
@@ -2239,6 +2253,301 @@ footer {
 	justify-content: flex-end;
 	padding: 10px 30px 22px;
 	background: var(--color-paper);
+}
+
+.cafe-science-page {
+	min-height: 100vh;
+	background:
+		linear-gradient(rgba(239, 237, 228, 0.52), rgba(239, 237, 228, 0.52)),
+		url("img/cafe-science-background.jpg") center 54% / cover no-repeat;
+}
+
+.cafe-science-header {
+	min-height: 59px;
+	margin: 0 12px 0 6px;
+	padding: 5px 14px;
+}
+
+.cafe-science-header .gallery-logo {
+	width: 64px;
+	height: 48px;
+}
+
+.cafe-science-header .gallery-wordmark {
+	margin-right: auto;
+	font-size: clamp(22px, 3.8vw, 32px);
+}
+
+.cafe-science-header .gallery-nav {
+	gap: clamp(16px, 4.3vw, 40px);
+}
+
+.cafe-science-header .gallery-nav-link {
+	min-width: 90px;
+	min-height: 33px;
+	font-size: 13px;
+}
+
+.cafe-science-main {
+	flex: 1;
+	padding: 4px 4.5% 28px;
+}
+
+.cafe-science-intro {
+	text-align: left;
+}
+
+.cafe-science-intro h1 {
+	margin: 0 0 2px;
+	font-family: "Paprika", cursive;
+	font-size: clamp(28px, 4vw, 38px);
+	font-weight: 400;
+	line-height: 1.25;
+	text-align: center;
+}
+
+.cafe-science-intro p {
+	margin: 8px 0 0;
+	font-size: 15px;
+	line-height: 1.16;
+}
+
+.cafe-science-events {
+	width: 72%;
+	margin: 38px auto 0;
+}
+
+.cafe-science-event {
+	margin: 0 0 34px;
+	padding: 6px 10px 8px;
+	border-radius: 2px;
+	background: rgba(239, 237, 228, 0.58);
+}
+
+.cafe-science-event h2 {
+	margin: 0 0 3px;
+	font-family: "Paprika", cursive;
+	font-size: clamp(17px, 2.4vw, 21px);
+	font-weight: 400;
+	line-height: 1.15;
+}
+
+.cafe-science-event p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.12;
+}
+
+.cafe-science-footer {
+	position: absolute;
+	right: 18px;
+	bottom: 12px;
+	padding: 0;
+	background: transparent;
+}
+
+.cafe-science-footer .gallery-home-button {
+	min-width: 0;
+	padding: 5px 8px;
+	background: rgba(239, 237, 228, 0.82);
+	font-size: 12px;
+}
+
+.arts-crafts-page {
+	min-height: 100vh;
+	background:
+		linear-gradient(rgba(239, 237, 228, 0.52), rgba(239, 237, 228, 0.52)),
+		url("img/cafe-science-background.jpg") center 54% / cover no-repeat;
+}
+
+.arts-crafts-header {
+	min-height: 59px;
+	margin: 0 12px 0 6px;
+	padding: 5px 14px;
+}
+
+.arts-crafts-header .gallery-logo {
+	width: 64px;
+	height: 48px;
+}
+
+.arts-crafts-header .gallery-wordmark {
+	margin-right: auto;
+	font-size: clamp(22px, 3.8vw, 32px);
+}
+
+.arts-crafts-header .gallery-nav {
+	gap: clamp(16px, 4.3vw, 40px);
+}
+
+.arts-crafts-header .gallery-nav-link {
+	min-width: 90px;
+	min-height: 33px;
+	font-size: 13px;
+}
+
+.arts-crafts-main {
+	flex: 1;
+	padding: 4px 4.5% 28px;
+}
+
+.arts-crafts-intro h1 {
+	margin: 0 0 2px;
+	font-family: "Paprika", cursive;
+	font-size: clamp(28px, 4vw, 38px);
+	font-weight: 400;
+	line-height: 1.25;
+	text-align: center;
+}
+
+.arts-crafts-intro p {
+	margin: 8px 0 0;
+	font-size: 15px;
+	line-height: 1.16;
+}
+
+.arts-crafts-events {
+	width: 72%;
+	margin: 38px auto 0;
+}
+
+.arts-crafts-event {
+	margin: 0 0 34px;
+	padding: 6px 10px 8px;
+	border-radius: 2px;
+	background: rgba(239, 237, 228, 0.58);
+}
+
+.arts-crafts-event h2 {
+	margin: 0 0 3px;
+	font-family: "Paprika", cursive;
+	font-size: clamp(17px, 2.4vw, 21px);
+	font-weight: 400;
+	line-height: 1.15;
+}
+
+.arts-crafts-event p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.12;
+}
+
+.arts-crafts-footer {
+	position: absolute;
+	right: 18px;
+	bottom: 12px;
+	padding: 0;
+	background: transparent;
+}
+
+.arts-crafts-footer .gallery-home-button {
+	min-width: 0;
+	padding: 5px 8px;
+	background: rgba(239, 237, 228, 0.82);
+	font-size: 12px;
+}
+
+.pages-pour-overs-page {
+	min-height: 100vh;
+	background:
+		linear-gradient(rgba(239, 237, 228, 0.52), rgba(239, 237, 228, 0.52)),
+		url("img/cafe-science-background.jpg") center 54% / cover no-repeat;
+}
+
+.pages-pour-overs-header {
+	min-height: 59px;
+	margin: 0 12px 0 6px;
+	padding: 5px 14px;
+}
+
+.pages-pour-overs-header .gallery-logo {
+	width: 64px;
+	height: 48px;
+}
+
+.pages-pour-overs-header .gallery-wordmark {
+	margin-right: auto;
+	font-size: clamp(22px, 3.8vw, 32px);
+}
+
+.pages-pour-overs-header .gallery-nav {
+	gap: clamp(16px, 4.3vw, 40px);
+}
+
+.pages-pour-overs-header .gallery-nav-link {
+	min-width: 90px;
+	min-height: 33px;
+	font-size: 13px;
+}
+
+.pages-pour-overs-main {
+	flex: 1;
+	padding: 4px 4.5% 28px;
+}
+
+.pages-pour-overs-intro h1 {
+	margin: 0 0 2px;
+	font-family: "Paprika", cursive;
+	font-size: clamp(28px, 4vw, 38px);
+	font-weight: 400;
+	line-height: 1.25;
+	text-align: center;
+}
+
+.pages-pour-overs-intro p {
+	margin: 8px 0 0;
+	font-size: 15px;
+	line-height: 1.16;
+}
+
+.pages-pour-overs-events {
+	width: 72%;
+	margin: 28px auto 0;
+}
+
+.pages-pour-overs-event {
+	margin: 0 0 34px;
+	padding: 6px 10px 8px;
+	border-radius: 2px;
+	background: rgba(239, 237, 228, 0.58);
+}
+
+.pages-pour-overs-event h2,
+.pages-pour-overs-event h3 {
+	margin: 0 0 3px;
+	font-family: "Paprika", cursive;
+	font-weight: 400;
+	line-height: 1.15;
+}
+
+.pages-pour-overs-event h2 {
+	font-size: clamp(19px, 2.7vw, 24px);
+	text-align: center;
+}
+
+.pages-pour-overs-event h3 {
+	font-size: clamp(17px, 2.4vw, 21px);
+}
+
+.pages-pour-overs-event p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.12;
+}
+
+.pages-pour-overs-footer {
+	position: absolute;
+	right: 18px;
+	bottom: 12px;
+	padding: 0;
+	background: transparent;
+}
+
+.pages-pour-overs-footer .gallery-home-button {
+	min-width: 0;
+	padding: 5px 8px;
+	background: rgba(239, 237, 228, 0.82);
+	font-size: 12px;
 }
 
 @media (max-width: 800px) {
@@ -2340,6 +2649,104 @@ body.lightbox-open {
 
 	.news-footer {
 		padding: 16px;
+	}
+}
+
+@media (max-width: 800px) {
+	.cafe-science-header {
+		flex-wrap: wrap;
+		gap: 8px 10px;
+		padding: 6px 10px;
+	}
+
+	.cafe-science-header .gallery-nav {
+		order: 1;
+		width: 100%;
+		gap: 8px;
+	}
+
+	.cafe-science-header .gallery-nav-link {
+		min-width: 0;
+		flex: 1;
+		font-size: 11px;
+	}
+
+	.cafe-science-main {
+		padding-right: 16px;
+		padding-left: 16px;
+	}
+
+	.cafe-science-events {
+		width: 92%;
+		margin-top: 28px;
+	}
+
+	.cafe-science-event {
+		margin-bottom: 20px;
+	}
+
+	.arts-crafts-header {
+		flex-wrap: wrap;
+		gap: 8px 10px;
+		padding: 6px 10px;
+	}
+
+	.arts-crafts-header .gallery-nav {
+		order: 1;
+		width: 100%;
+		gap: 8px;
+	}
+
+	.arts-crafts-header .gallery-nav-link {
+		min-width: 0;
+		flex: 1;
+		font-size: 11px;
+	}
+
+	.arts-crafts-main {
+		padding-right: 16px;
+		padding-left: 16px;
+	}
+
+	.arts-crafts-events {
+		width: 92%;
+		margin-top: 28px;
+	}
+
+	.arts-crafts-event {
+		margin-bottom: 20px;
+	}
+
+	.pages-pour-overs-header {
+		flex-wrap: wrap;
+		gap: 8px 10px;
+		padding: 6px 10px;
+	}
+
+	.pages-pour-overs-header .gallery-nav {
+		order: 1;
+		width: 100%;
+		gap: 8px;
+	}
+
+	.pages-pour-overs-header .gallery-nav-link {
+		min-width: 0;
+		flex: 1;
+		font-size: 11px;
+	}
+
+	.pages-pour-overs-main {
+		padding-right: 16px;
+		padding-left: 16px;
+	}
+
+	.pages-pour-overs-events {
+		width: 92%;
+		margin-top: 20px;
+	}
+
+	.pages-pour-overs-event {
+		margin-bottom: 20px;
 	}
 
 	.lightbox {
