@@ -85,7 +85,7 @@
 					</div>
 				</section>
 
-				<form class="contact-form" action="mailto:thedailygrind@outlook.com" method="post" enctype="text/plain">
+				<form id="contact_form" class="contact-form" action="mailto:thedailygrind@outlook.com" method="post" enctype="text/plain">
 					<div class="form-name-row">
 						<label class="form-field">
 							<span>First Name <span class="required-marker" aria-hidden="true">*</span></span>
@@ -104,6 +104,10 @@
 						<span>Comment or Message: <span class="required-marker" aria-hidden="true">*</span></span>
 						<textarea name="message" rows="6" required></textarea>
 					</label>
+					<label class="form-field">
+						<span>What is the name of this business? <span class="required-marker" aria-hidden="true">*</span></span>
+						<input type="text" id="quiz" name="quiz" required />
+					</label>
 					<button class="send-message" type="submit">Send Message <span aria-hidden="true">⟶</span></button>
 				</form>
 			</div>
@@ -111,5 +115,21 @@
 		<footer class="back-home-footer">
 			<a class="back-home-link" href="index.html">← Back to Home</a>
 		</footer>
+		<script>
+			const contactForm = document.getElementById('contact_form');
+			const quizAnswer = document.getElementById('quiz');
+			quizAnswer.addEventListener('input', function () {
+				quizAnswer.setCustomValidity('');
+			});
+			contactForm.addEventListener('submit', function (event) {
+				const answer = quizAnswer.value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+				if (answer !== 'the daily grind' && answer !== 'the daily grind cafe') {
+					event.preventDefault();
+					quizAnswer.setCustomValidity('Please enter the correct answer.');
+					quizAnswer.reportValidity();
+					quizAnswer.focus();
+				}
+			});
+		</script>
 	</body>
 </html>
